@@ -1,0 +1,6 @@
+{
+  "name": "Vehicle Health Infotainment",
+  "description": "Premium 16:9 widescreen vehicle health and diagnostic dashboard, optimized for luxury EV and automotive displays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

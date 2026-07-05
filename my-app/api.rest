@@ -1,0 +1,12 @@
+
+### Get all posts
+GET http://localhost:3000/api/posts
+
+### Create a new post
+POST http://localhost:3000/api/posts
+Content-Type: application/json
+
+{
+    "title": "My First Post",
+    "body": "This is my first post"
+}
